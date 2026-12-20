@@ -15,6 +15,9 @@ what it actually measures, and links to the paper and any public resources.
 It is a map of the evaluation landscape, not a leaderboard. Results move
 quickly; read the linked papers before choosing a benchmark.
 
+> **Project status: work in progress.** This project is still under development
+> and will be further improved in subsequent updates.
+
 <!-- STATS:START -->
 **14 benchmarks** · **12 peer-reviewed** · **2 preprints** · publication years **2024–2026**
 <!-- STATS:END -->
