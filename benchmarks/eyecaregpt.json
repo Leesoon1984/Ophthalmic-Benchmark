@@ -1,0 +1,28 @@
+{
+  "id": "eyecaregpt",
+  "name": "EyecareGPT",
+  "full_name": "EyecareGPT: Boosting Comprehensive Ophthalmology Understanding with Tailored Dataset, Benchmark and Model",
+  "year": 2025,
+  "status": "peer_reviewed",
+  "venue": "ACM Multimedia 2025",
+  "focus": [
+    "multimodal-vqa",
+    "dataset",
+    "ophthalmic-diagnosis"
+  ],
+  "modalities": [
+    "Ophthalmic imaging (mixed)"
+  ],
+  "evaluation": [
+    "Ophthalmic diagnostic evaluation",
+    "Vision-language understanding"
+  ],
+  "scope": "Eyecare Kit combines Eyecare-100K visual instruction data, Eyecare-Bench for evaluating LVLMs on ophthalmic diagnosis, and the EyecareGPT model.",
+  "why_it_matters": "Couples a dedicated ophthalmic instruction dataset and diagnostic benchmark with a model tailored for fine-grained lesion understanding.",
+  "links": {
+    "paper": "https://doi.org/10.1145/3746027.3755229",
+    "arxiv": "https://arxiv.org/abs/2504.13650",
+    "code": "https://github.com/DCDmllm/EyecareGPT"
+  },
+  "last_verified": "2026-12-21"
+}

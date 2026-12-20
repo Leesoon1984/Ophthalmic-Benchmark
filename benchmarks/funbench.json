@@ -1,0 +1,32 @@
+{
+  "id": "funbench",
+  "name": "FunBench",
+  "full_name": "FunBench: Benchmarking Fundus Reading Skills of MLLMs",
+  "year": 2025,
+  "status": "peer_reviewed",
+  "venue": "MICCAI 2025",
+  "focus": [
+    "fine-grained-understanding",
+    "multimodal-vqa"
+  ],
+  "modalities": [
+    "Color fundus photography (CFP)"
+  ],
+  "evaluation": [
+    "Modality perception",
+    "Anatomy perception",
+    "Lesion analysis",
+    "Disease diagnosis",
+    "Linear-probe vision-encoder evaluation",
+    "Knowledge-prompted LLM evaluation",
+    "Holistic evaluation"
+  ],
+  "scope": "A hierarchical fundus-reading VQA benchmark spanning four task levels from modality perception to disease diagnosis, with three evaluation modes.",
+  "why_it_matters": "Separates vision-encoder and language-model contributions to fundus reading, exposing bottlenecks that aggregate scores obscure.",
+  "links": {
+    "paper": "https://doi.org/10.1007/978-3-032-04978-0_27",
+    "arxiv": "https://arxiv.org/abs/2503.00901",
+    "dataset": "https://huggingface.co/datasets/AIMClab-RUC/FunBench"
+  },
+  "last_verified": "2026-12-21"
+}

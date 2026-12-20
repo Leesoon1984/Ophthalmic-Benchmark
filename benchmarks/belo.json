@@ -1,0 +1,28 @@
+{
+  "id": "belo",
+  "name": "BELO",
+  "full_name": "BEnchmarking Large Language Models for Ophthalmology (BELO): An Expert-Curated Data Set and Evaluation Framework for Knowledge and Reasoning",
+  "year": 2026,
+  "status": "peer_reviewed",
+  "venue": "Ophthalmology Science",
+  "focus": [
+    "knowledge",
+    "clinical-reasoning"
+  ],
+  "modalities": [
+    "Text only"
+  ],
+  "evaluation": [
+    "Clinical accuracy",
+    "Macro-F1",
+    "Text-generation quality",
+    "Expert review of reasoning quality"
+  ],
+  "scope": "900 expert-curated multiple-choice questions on ophthalmic knowledge and reasoning, with accuracy and text-generation evaluation and a hold-out leaderboard.",
+  "why_it_matters": "Moves beyond accuracy-only exam scores by incorporating expert review of reasoning quality and public leaderboard comparison.",
+  "links": {
+    "paper": "https://doi.org/10.1016/j.xops.2025.101050",
+    "arxiv": "https://arxiv.org/abs/2507.15717"
+  },
+  "last_verified": "2026-12-21"
+}

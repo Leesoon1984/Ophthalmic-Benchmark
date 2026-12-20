@@ -1,0 +1,30 @@
+{
+  "id": "multieye",
+  "name": "MultiEYE",
+  "full_name": "MultiEYE: Dataset and Benchmark for OCT-Enhanced Retinal Disease Recognition from Fundus Images",
+  "year": 2025,
+  "status": "peer_reviewed",
+  "venue": "IEEE Transactions on Medical Imaging",
+  "focus": [
+    "cross-modal-learning",
+    "retinal-screening",
+    "dataset"
+  ],
+  "modalities": [
+    "Color fundus photography (CFP)",
+    "Optical coherence tomography (OCT)"
+  ],
+  "evaluation": [
+    "OCT-enhanced disease recognition from fundus images",
+    "Multi-class eye disease classification",
+    "Unpaired multimodal training"
+  ],
+  "scope": "A multi-modal, multi-class retinal disease dataset and benchmark for using unpaired OCT data during training while testing on fundus photographs.",
+  "why_it_matters": "Reflects a common clinical constraint: OCT is available during training but only fundus photography is available at test time.",
+  "links": {
+    "paper": "https://doi.org/10.1109/tmi.2024.3518067",
+    "arxiv": "https://arxiv.org/abs/2412.09402",
+    "code": "https://github.com/xmed-lab/MultiEYE"
+  },
+  "last_verified": "2026-12-21"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ophthbench",
+  "name": "OphthBench",
+  "full_name": "OphthBench: A Comprehensive Benchmark for Evaluating Large Language Models in Chinese Ophthalmology",
+  "year": 2025,
+  "status": "preprint",
+  "venue": "arXiv preprint",
+  "focus": [
+    "knowledge",
+    "clinical-reasoning"
+  ],
+  "modalities": [
+    "Text only"
+  ],
+  "evaluation": [
+    "Education",
+    "Triage",
+    "Diagnosis",
+    "Treatment",
+    "Prognosis"
+  ],
+  "scope": "A Chinese ophthalmology benchmark covering education, triage, diagnosis, treatment and prognosis: 9 tasks and 591 questions, evaluated on 39 LLMs.",
+  "why_it_matters": "Provides a Chinese-language, workflow-spanning assessment rather than a purely academic question bank.",
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2502.01243"
+  },
+  "last_verified": "2026-12-21"
+}

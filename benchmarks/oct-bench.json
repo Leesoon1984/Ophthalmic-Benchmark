@@ -1,0 +1,29 @@
+{
+  "id": "oct-bench",
+  "name": "OCT-Bench",
+  "full_name": "Can Multimodal Large Language Models Understand OCT?",
+  "year": 2026,
+  "status": "preprint",
+  "venue": "arXiv preprint",
+  "focus": [
+    "fine-grained-understanding",
+    "multimodal-vqa",
+    "clinical-reasoning"
+  ],
+  "modalities": [
+    "Optical coherence tomography (OCT)"
+  ],
+  "evaluation": [
+    "Perception",
+    "Cognition",
+    "Reasoning",
+    "20 fine-grained OCT tasks"
+  ],
+  "scope": "A 10,076-question multiple-choice benchmark from 4,137 OCT images across seven datasets, covering 20 tasks in perception, cognition and reasoning.",
+  "why_it_matters": "Evaluates a complete OCT cognitive process from visual perception to clinical reasoning, not just disease classification.",
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2607.16609",
+    "code": "https://github.com/baochenfu/OCT-Bench/"
+  },
+  "last_verified": "2026-12-21"
+}

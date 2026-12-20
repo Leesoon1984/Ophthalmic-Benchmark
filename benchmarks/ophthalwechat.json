@@ -1,0 +1,29 @@
+{
+  "id": "ophthalwechat",
+  "name": "OphthalWeChat",
+  "full_name": "Benchmarking Large Multimodal Models for Ophthalmic Visual Question Answering with OphthalWeChat",
+  "year": 2026,
+  "status": "peer_reviewed",
+  "venue": "Advances in Ophthalmology Practice and Research",
+  "focus": [
+    "multimodal-vqa",
+    "dataset",
+    "ophthalmic-diagnosis"
+  ],
+  "modalities": [
+    "Ophthalmic imaging (29 modalities)"
+  ],
+  "evaluation": [
+    "Binary VQA",
+    "Single-choice VQA",
+    "Open-ended VQA",
+    "Chinese and English subsets"
+  ],
+  "scope": "Bilingual ophthalmic VQA benchmark built from WeChat posts: 3,469 images and 30,120 QA pairs across 29 imaging modalities and 548 conditions.",
+  "why_it_matters": "Adds real-world, bilingual multimodal VQA across many conditions and modality combinations, beyond curated single-dataset benchmarks.",
+  "links": {
+    "paper": "https://doi.org/10.1016/j.aopr.2025.10.006",
+    "arxiv": "https://arxiv.org/abs/2505.19624"
+  },
+  "last_verified": "2026-12-21"
+}

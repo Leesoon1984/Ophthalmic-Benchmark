@@ -1,0 +1,27 @@
+{
+  "id": "funpiq",
+  "name": "FunPiQ",
+  "full_name": "FunPiQ: A New Benchmark for Pixel-Level Quality Assessment in Fundus Images",
+  "year": 2026,
+  "status": "peer_reviewed",
+  "venue": "MICCAI 2026",
+  "focus": [
+    "image-quality"
+  ],
+  "modalities": [
+    "Color fundus photography (CFP)"
+  ],
+  "evaluation": [
+    "Pixel-level fundus image quality assessment",
+    "Localized degradation evaluation",
+    "Image-level quality classification"
+  ],
+  "scope": "A pixel-level fundus image quality assessment benchmark with pixel-level annotations, plus EFIQA-CP, an explainable-by-design quality-assessment approach.",
+  "why_it_matters": "Adds pixel-level quality annotations to fundus image quality assessment, enabling evaluation of localized degradations rather than only image-level labels.",
+  "links": {
+    "paper": "https://doi.org/10.1007/978-3-032-38470-6_11",
+    "arxiv": "https://arxiv.org/abs/2606.25915",
+    "code": "https://github.com/penway/FunPiQ"
+  },
+  "last_verified": "2026-12-21"
+}

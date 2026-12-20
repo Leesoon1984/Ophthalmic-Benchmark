@@ -1,0 +1,28 @@
+{
+  "id": "x-pcr",
+  "name": "X-PCR",
+  "full_name": "X-PCR: A Benchmark for Cross-modality Progressive Clinical Reasoning in Ophthalmic Diagnosis",
+  "year": 2026,
+  "status": "peer_reviewed",
+  "venue": "CVPR 2026",
+  "focus": [
+    "clinical-reasoning",
+    "multimodal-vqa"
+  ],
+  "modalities": [
+    "Ophthalmic imaging (six modalities)"
+  ],
+  "evaluation": [
+    "Six-stage progressive clinical reasoning chain",
+    "Cross-modality reasoning over six imaging modalities"
+  ],
+  "scope": "Two reasoning tasks spanning a six-stage clinical workflow and six imaging modalities, with 26,415 images and 177,868 expert-verified VQA pairs across 52 ophthalmic diseases.",
+  "why_it_matters": "Evaluates the whole diagnostic reasoning process and cross-modal integration, rather than isolated single-modality answers.",
+  "links": {
+    "paper": "https://doi.org/10.1109/cvpr54509.2026.03088",
+    "arxiv": "https://arxiv.org/abs/2604.20350",
+    "code": "https://github.com/CVI-SZU/X-PCR",
+    "proceedings": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_X-PCR_A_Benchmark_for_Cross-modality_Progressive_Clinical_Reasoning_in_Ophthalmic_CVPR_2026_paper.html"
+  },
+  "last_verified": "2026-12-21"
+}

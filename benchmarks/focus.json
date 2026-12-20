@@ -1,0 +1,32 @@
+{
+  "id": "focus",
+  "name": "FOCUS",
+  "full_name": "FOCUS: Benchmarking Retinal Model Generalization from Foundation Vision Encoders to Multimodal LLMs",
+  "year": 2026,
+  "status": "peer_reviewed",
+  "venue": "NeurIPS 2026 (Evaluations & Datasets Track)",
+  "focus": [
+    "model-generalization",
+    "retinal-screening"
+  ],
+  "modalities": [
+    "Color fundus photography (CFP)"
+  ],
+  "evaluation": [
+    "Binary diabetic retinopathy",
+    "Referable diabetic retinopathy",
+    "Glaucomatous optic neuropathy",
+    "Ranking performance",
+    "Calibration",
+    "Subgroup disparities",
+    "Image-quality robustness"
+  ],
+  "scope": "Cross-dataset retinal screening on 10 public datasets, measuring robustness, calibration, subgroup disparities, and image-quality robustness across vision encoders and multimodal LLMs.",
+  "why_it_matters": "Tests whether retinal models remain reliable under dataset shift and across model families, not only on a single in-distribution split.",
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2609.33158",
+    "code": "https://github.com/dsrestrepo/FOCUS-Retinal-Benchmark",
+    "project": "https://huggingface.co/spaces/dsrestrepo/FOCUS-Retinal-Benchmark"
+  },
+  "last_verified": "2026-12-21"
+}

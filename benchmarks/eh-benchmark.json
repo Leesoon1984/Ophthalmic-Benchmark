@@ -1,0 +1,28 @@
+{
+  "id": "eh-benchmark",
+  "name": "EH-Benchmark",
+  "full_name": "EH-Benchmark: Ophthalmic Hallucination Benchmark and Agent-Driven Top-Down Traceable Reasoning Workflow",
+  "year": 2026,
+  "status": "peer_reviewed",
+  "venue": "Information Fusion",
+  "focus": [
+    "hallucination",
+    "clinical-reasoning"
+  ],
+  "modalities": [
+    "Ophthalmic imaging (mixed)"
+  ],
+  "evaluation": [
+    "Visual understanding hallucinations",
+    "Logical composition hallucinations",
+    "Agent-assisted hallucination mitigation"
+  ],
+  "scope": "Evaluates visual-understanding and logical-composition hallucinations in ophthalmic multimodal models, with a three-stage traceable reasoning workflow.",
+  "why_it_matters": "Makes hallucination a first-class evaluation target, exposing failure modes that diagnostic accuracy alone can hide.",
+  "links": {
+    "paper": "https://doi.org/10.1016/j.inffus.2025.103631",
+    "arxiv": "https://arxiv.org/abs/2507.22929",
+    "code": "https://github.com/ppxy1/EH-Benchmark"
+  },
+  "last_verified": "2026-12-21"
+}

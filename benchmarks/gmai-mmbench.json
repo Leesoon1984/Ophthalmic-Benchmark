@@ -1,0 +1,28 @@
+{
+  "id": "gmai-mmbench",
+  "name": "GMAI-MMBench",
+  "full_name": "GMAI-MMBench: A Comprehensive Multimodal Evaluation Benchmark Towards General Medical AI",
+  "year": 2024,
+  "status": "peer_reviewed",
+  "venue": "NeurIPS 2024",
+  "focus": [
+    "general-medical",
+    "multimodal-vqa"
+  ],
+  "modalities": [
+    "General medical imaging (includes ophthalmic subsets)"
+  ],
+  "evaluation": [
+    "18 clinical tasks",
+    "VQA across four perceptual granularities",
+    "General medical multimodal evaluation"
+  ],
+  "scope": "A general medical multimodal VQA benchmark built from 284 datasets and 38 modalities, with ophthalmic subsets but not eye-specific coverage.",
+  "why_it_matters": "A broad external reference for situating ophthalmic multimodal evaluations within general medical AI performance.",
+  "links": {
+    "arxiv": "https://arxiv.org/abs/2408.03361",
+    "code": "https://github.com/uni-medical/GMAI-MMBench",
+    "dataset": "https://huggingface.co/datasets/OpenGVLab/GMAI-MMBench"
+  },
+  "last_verified": "2026-12-21"
+}

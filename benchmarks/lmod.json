@@ -1,0 +1,33 @@
+{
+  "id": "lmod",
+  "name": "LMOD",
+  "full_name": "LMOD: A Large Multimodal Ophthalmology Dataset and Benchmark for Large Vision-Language Models",
+  "year": 2025,
+  "status": "peer_reviewed",
+  "venue": "Findings of NAACL 2025",
+  "focus": [
+    "multimodal-vqa",
+    "dataset",
+    "ophthalmic-diagnosis"
+  ],
+  "modalities": [
+    "Optical coherence tomography (OCT)",
+    "Color fundus photography (CFP)",
+    "Scanning laser ophthalmoscopy (SLO)",
+    "Lens photography",
+    "Surgical scenes"
+  ],
+  "evaluation": [
+    "Anatomical information understanding",
+    "Disease diagnosis",
+    "Subgroup analysis"
+  ],
+  "scope": "A 21,993-instance multimodal ophthalmology benchmark covering five imaging modalities, free-text and demographic data, and disease biomarkers.",
+  "why_it_matters": "Large-scale coverage across five eye-imaging types and three main applications, from anatomical understanding to subgroup analysis.",
+  "links": {
+    "paper": "https://doi.org/10.18653/v1/2025.findings-naacl.135",
+    "arxiv": "https://arxiv.org/abs/2410.01620",
+    "project": "https://kfzyqin.github.io/lmod/"
+  },
+  "last_verified": "2026-12-21"
+}

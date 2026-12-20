@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this registry, please cite it and the original benchmark papers."
+title: "Ophthalmic-Benchmark"
+abstract: "A structured, source-linked atlas of benchmarks for evaluating AI in ophthalmology."
+type: software
+version: "0.1.0"
+date-released: "2026-12-21"
+authors:
+  - name: "Leesoon1984"
+repository-code: "https://github.com/Leesoon1984/Ophthalmic-Benchmark"
+license: "MIT"
